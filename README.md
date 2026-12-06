@@ -38,7 +38,6 @@
 
 <a href="https://github.com/fatehkabbani">GitHub</a>
 
-<p align="center"><sub>fateh kabbani · <a href="https://www.gitskins.com/readme-generator?template=community-ashish-singh-chauhan-vfvk">Ashish Singh Chauhan</a> template by <a href="https://www.gitskins.com/creators/ashish11-cyber">@ashish11-cyber</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fatehkabbani">GitSkins</a></sub></p>
 <!--START_SECTION:waka-->
 
 ```txt
